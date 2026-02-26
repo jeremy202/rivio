@@ -1,0 +1,11 @@
+.viewWrap { }
+
+.backBtn {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: none; border: 1px solid var(--border);
+  color: var(--muted); font-family: var(--font-display);
+  font-size: .78rem; font-weight: 600;
+  padding: 7px 16px; border-radius: 100px;
+  cursor: pointer; transition: all .15s;
+}
+.backBtn:hover { border-color: var(--border2); color: var(--text); }
